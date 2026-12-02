@@ -1,5 +1,5 @@
 # El laberinto de los tres portales
-# Alicia Viridiana Ortiz Guzman
+# Alicia Viridiana Ortiz Guzman 220743255
 # Programacion 1 | CUGDL |
 
 import pgzrun
