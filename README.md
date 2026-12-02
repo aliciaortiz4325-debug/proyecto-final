@@ -1,5 +1,5 @@
 # El laberinto de los tres portales
-# Alexa Michelle Rodriguez Lara 219428753
+# Alicia Viridiana Ortiz Guzman
 # Programacion 1 | CUGDL |
 
 import pgzrun
